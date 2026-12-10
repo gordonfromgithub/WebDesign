@@ -455,10 +455,10 @@ td {
 }
 
 .imageText img {
-    width: 300px;
+    width: 200px;
     height: 600px;
 
-    object-fit: cover;
+    object-fit: contain;
     flex-shrink: 0;
 }
 
@@ -473,7 +473,6 @@ td {
 
 .imageTextContent h2 {
     margin: 0;
-    font-size:15px;
 }
 
 /*-- ------------------------------------------------ -->
