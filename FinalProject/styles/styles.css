@@ -458,7 +458,7 @@ td {
     width: 200px;
     height: 600px;
 
-    object-fit: contain;
+    object-fit: cover;
     flex-shrink: 0;
 }
 
