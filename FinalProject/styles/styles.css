@@ -444,7 +444,7 @@ td {
 
 .imageText { /*image container*/
     display: flex;
-    align-items: flex-start;
+    align-items: stretch;
     justify-content: center;
 
     width: 80%;
@@ -456,7 +456,7 @@ td {
 
 .imageText img {
     width: 200px;
-    height: 600px;
+    height: auto;
 
     object-fit: cover;
     flex-shrink: 0;
