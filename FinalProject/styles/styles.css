@@ -455,8 +455,8 @@ td {
 }
 
 .imageText img {
-    width: 200px;
-    height: 300px;
+    width: 300px;
+    height: 600px;
 
     object-fit: cover;
     flex-shrink: 0;
