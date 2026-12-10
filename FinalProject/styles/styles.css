@@ -471,8 +471,9 @@ td {
     flex: 1;
 }
 
-.imageTextContent h2 {
+.imageTextContent h1, h2 {
     margin: 0;
+    padding: 10px;
 }
 
 /*-- ------------------------------------------------ -->
