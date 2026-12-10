@@ -438,7 +438,46 @@ td {
     background-color: rgb(165, 116, 42);
 }
 
-/* ----- Media Query ----- */
+/*-- ------------------------------------------------ -->
+<!-- -------------- NEW COMPONENT ------------------- -->
+<!-- ------------------------------------------------ -->*/
+
+.imageText { /*image container*/
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+
+    width: 80%;
+    max-width: 1100px;
+    margin: 30px auto;
+
+    gap: 30px;
+}
+
+.imageText img {
+    width: 200px;
+    height: 300px;
+
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.imageTextContent { /*text container*/
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+
+    flex: 1;
+}
+
+.imageTextContent p {
+    margin: 0;
+}
+
+/*-- ------------------------------------------------ -->
+<!-- ---------------- MEDIA QUERY ------------------- -->
+<!-- ------------------------------------------------ -->*/
     @media (max-width: 600px) {
 
     body {
