@@ -1,9 +1,17 @@
 # Something new I learned while building this final site:
-
+The "inline-block" display used for my navigation bar automatically adds a new line once there is too much on a single line; rather than shrinking the text of flowing past the length of the page. This second line is even automatically centered, which was incredibly convenient. Also convenient was how easy it was to insert a line break, in case I wanted to manually separate content in a nav bar without waiting for an overflow.
 # How I balanced creativity and user experience:
-
+I'd say the most creative choice made in designing my website was the choice of font and color palette; which I decided to stick with for this final revision. To me, it gives off a vibe that's innocent, airy, and visually appealing; and while the color combination and font used are certainly unorthodox, I made sure to pick the ideal shades and font so that everything was still easily legible (as well as giving careful consideration to which components used what colors).
 # Two things I'm most proud of:
+Truthfully, I'm most proud of how much information I was able to pack into the new pages; something I felt was severely lacking in the site's first revision. With the new additions, the website feels closer than ever to achieving its goal of preserving Tickezo's legacy; as well as providing context to outsiders as to why his Japanese Derby Victory was so significant. Considering the research alone took me an entire day of work, I'd be remiss not to take pride in what it resulted in.
 
+If I had to pick something else to be proud of, it would have to be the site's custom icons. Though I anticipated I would need to make new ones for the new pages, I was able to repurpose existing ones (and rearrange the placement of icons in the nav bar) in such a way that the use of said icons across the entire site feels more consistent and appropriate than ever.
 # Two skills learned this semester that most impacted my practice:
+1 - HTML Styling: While having reusable CSS classes is nice, sometimes you just need to make a small change to a single instance of a component without making an entire new class for it. In cases like these, the ability to style individual instances of a class indepentently by using <span style> was invaluable.
+
+2 - Comments: At the start of the semester, my code was very messy and slapdash. If there's anything I learned from this class, it was that organizing your code is NECESSARY the longer it gets - as well as learning exactly how to do that. Grouping related CSS classes together under a single header not only makes them easier to find, but also makes it easier to identify what lines of code trigger what changes. Of course, this process becomes even more trivial with the occasional comment line detailing what a class (or line)'s exact purpose is.
 
 # Two takeaways from this course:
+1 - ALWAYS make your wireframes first; it's much easier to make necessary changes *before* you've done all the work, not to mention it gives you a goal to strive for.
+
+2 - Github updates can take an unpredictable amount of time, so always find something to keep yourself busy with while waiting to check the latest revision of your site.
