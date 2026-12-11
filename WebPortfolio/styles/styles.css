@@ -274,7 +274,7 @@ img {
  width: 400px;
  height: 500px;
  height: auto;
- background-color: #ea0000;
+ background-color: #1e62de;
  padding: 10px;
  padding-bottom: 35px;
  margin: 1%;
@@ -305,7 +305,7 @@ img {
 .support-card img {
  display: block;
  max-height: 500px;
- max-width: auto;
+ max-width: 400px;
  margin: 0 auto;
  padding-bottom: 7%;
 }
@@ -484,7 +484,7 @@ td {
 .foot {
     margin: 0;
     padding: 5px;
-    text-align: left;
+    text-align: center;
 }
 
 .foot li {
@@ -499,6 +499,7 @@ td {
     text-decoration: none;
     font-weight: 400;
     font-style: normal;
+    font-family: "DynaPuff", system-ui;
 }
 
 /*-- ------------------------------------------------ -->
