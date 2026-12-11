@@ -1,11 +1,11 @@
 body {
-  background-color: #06e842;
+  background-color: #060715;
   padding: 20px;
 }
 
 /* Navigation bar background */
 nav {
-    background-color: #ff9eaf;
+    background-color: #060715;
 }
 
 /* top nav bar styling */
@@ -475,6 +475,30 @@ td {
 .imageTextContent h1, h2 {
     margin: 0;
     padding: 10px;
+}
+
+/*-- ------------------------------------------------ -->
+<!-- --------------- FOOTER ------------------------- -->
+<!-- ------------------------------------------------ -->*/
+
+.foot {
+    margin: 0;
+    padding: 5px;
+    text-align: left;
+}
+
+.foot li {
+    display: inline-block;
+    margin: 0 5px;
+}
+
+.foot a,
+.foot span {
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: 400;
+    font-style: normal;
 }
 
 /*-- ------------------------------------------------ -->
